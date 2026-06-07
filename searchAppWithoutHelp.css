@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.header-container {
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 16px 0 12px 0px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background-color: rgba(223, 248, 225, 1);
+}
+
+.main-container {
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.search-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.search-panel button {
+    background-color: rgb(23, 193, 37);
+    border-radius: 4px;
+    border: 2px solid rgb(23, 193, 37);
+    font-size: 16px;
+    padding: 8px;
+    color: white;
+    transition: 0.2s;
+}
+
+.search-panel input {
+    font-size: 16px;
+    padding: 8px;
+    border: 2px solid rgb(23, 193, 37);
+    border-radius: 4px;
+    outline: none;
+}
+
+.search-panel button:hover {
+    background-color: white;
+    border: 2px solid rgb(23, 193, 37);
+    color: rgb(23, 193, 37);
+    transform: scale(1.04);
+    transition: 0.2s;
+}
+
+img {
+    width: 90%;
+}
+
+.search-panel button:active {
+    transform: scale(0.96);
+}
+
+#counter-parent {
+    text-align: center;
+    margin: 0px;
+}
+
+#counter {
+    display: inline-block;
+    border: 2px solid rgb(23, 193, 37);
+    color: rgb(23, 193, 37);
+    border-radius: 4px;
+    font-size: 20px;
+    padding: 12px;
+    width: auto;
+    margin: 12px 0 0 0;
+}
+
+#result {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+    gap: 20px;
+}
+
+#result li {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    flex-direction: column;
+    box-shadow: 1px 1px 2px 1px rgb(23, 193, 37);
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+#result li:hover {
+    transform: scale(1.025);
+    transition: 0.2s;
+}
+
+#result img {
+    margin-bottom: 8px;
+}
+
+#result li h3 {
+    margin: 8px auto;
+}
+
+.card-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.delete-btn, .favorite-btn {
+    background-color: rgb(23, 193, 37);
+    border-radius: 4px;
+    border: 2px solid rgb(23, 193, 37);
+    font-size: 24px;
+    padding: 8px;
+    transition: 0.2s;
+    width: 72px;
+}
+
+.delete-btn:hover, .favorite-btn:hover { 
+    background-color: white;
+    border: 2px solid rgb(23, 193, 37);
+    color: rgb(23, 193, 37);
+    transform: scale(1.04);
+    transition: 0.2s;
+}
+
+.delete-btn:active, .favorite-btn:active {
+    transform: scale(0.96);
+}
+
+.favorite {
+    background: linear-gradient(120deg, rgba(23, 193, 37, 0.8), rgba(23, 193, 37, 0.6));
+}
